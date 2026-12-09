@@ -1096,3 +1096,234 @@ Turnos duros virão. Troque o "nunca vai dar certo" por duas práticas: a **list
 - Comunicação ultra-luxo e o custo do "talvez": https://godknowsiwanttobreakfree.com/2025/10/01/the-218-billion-communication-secret-that-separates-five-star-from-ultra-luxury/
 - Padrões de treinamento luxury (curadoria e discrição): https://savoy-hotel-dusseldorf.com/how-to-train-your-team-on-luxury12-service-standards-effectively/
 - Pedidos extravagantes de clientes ultra-ricos (relatos públicos): https://davidsguide.com/9-insane-requests-billionaires-make-of-their-luxury-travel-agent
+
+
+---
+
+# ATUALIZAÇÃO v4.2 — FOHOLOGY (Marlena): SALA QUE ANTECIPA
+
+Fonte: vídeos de Marlena (FOHology, formação USHG), transcritos e sintetizados para a nossa casa em 2026-12-09. Conteúdo parafraseado na voz da casa; técnica LAST atribuída à fonte.
+
+
+## 10 · Toques de mesa
+
+Um toque de mesa não é passar e perguntar, no fim: estava tudo bem? Ótimo, qualquer coisa é só chamar. Isso é presença de corpo, não de atenção. Toque de mesa é curiosidade em ação: fazer o cliente se sentir visto.
+
+E não acontece só no fim da refeição. Pode ser na chegada, durante o serviço, na saída. Se alguém sai com ar de quem não ficou satisfeito, esse é o momento perfeito: o que poderia ter sido melhor? É para isso que estou aqui; queremos melhorar.
+
+Pessoas adoram falar de si. Dê o palco: por que escolheram a nossa casa hoje? Vi que pediu esse prato, é um dos meus favoritos — está no ponto que você gosta? Perguntas específicas geram conexão; perguntas genéricas geram respostas genéricas.
+
+### A regra do toque
+
+1. Curiosidade genuína: pergunte porque quer saber, não porque o protocolo manda.
+2. Especificidade: fale do prato, da ocasião, da vista — nunca só está tudo bem?
+3. Momento certo: espalhe os toques pela refeição; hospitalidade boa é invisível, não é cerco.
+4. Escuta com consequência: se o cliente revelar um problema, aja na hora (ver Autonomia para recuperar).
+
+- ✗ Estava tudo bem? Ótimo, qualquer coisa me chama.
+- ✓ Por que escolheram a Terrazza hoje? — E o risotto, está no ponto que vocês gostam?
+- ✗ Passar só no fim, quando já não dá para corrigir nada.
+- ✓ Passar no meio do prato principal, quando ainda dá para ajustar ponto, ritmo e vinho.
+
+> **NA NOSSA CASA** — A vista é o nosso maior toque de mesa natural: quem veio pelo Duomo quer ser reconhecido nisso. Um comentário específico sobre a luz, a foto, o pôr do sol vale mais que três estava tudo bem.
+
+
+## 11 · Antecipar, não reagir
+
+Se o cliente precisa levantar a mão, procurar um olhar ou chamar, a equipe está reagindo — não antecipando. Serviço mediano virou o padrão da indústria; o que separa uma casa é uma equipe proativa.
+
+### Sinais que a sala manda
+
+- Copo a um terço: ofereça outra rodada ou a bebida do prato seguinte antes de pedirem. Ninguém deveria ter de pedir a própria bebida duas vezes.
+- Talher no chão: substituição na mesa em segundos, sem o cliente precisar acenar.
+- Prato difícil de comer (molho, osso, frutos do mar): guardanapos extras e utensílio certo chegam antes do pedido.
+- Linguagem corporal: olhar procurando, prato afastado, conversa interrompida — leia a mesa antes da boca falar.
+
+### Pergunta específica vence pergunta aberta
+
+Posso trazer mais alguma coisa? obriga o cliente a pensar do zero — e a resposta costuma ser não, mesmo quando ele queria algo. Pessoas nem sempre sabem o que querem até alguém nomear. Troque por proposta concreta: gostou do aperitivo? Posso trazer uma taça do vinho que acompanha o seu prato principal? Sim ou não, sem esforço.
+
+É assim que a venda acontece sem empurrar: o cliente se sente cuidado, não pressionado. E hospitalidade bem feita é invisível — distribuída pela refeição, nunca parece cerco. Por trás, é curadoria e treino.
+
+### Memória é hospitalidade
+
+Serviço é receber bem; hospitalidade é lembrar. O cliente reconhecido — o café de sempre, a mesa da vista, o aperitivo preferido — sente-se visto, e a sala inteira fica mais quente. Memória se treina: registre preferências e use-as na visita seguinte.
+
+- ✗ Ninguém reclamou e todo mundo comeu: fiz o meu trabalho.
+- ✓ Sem reclamações só significa expectativa atendida. Quero saber como criar um momento memorável.
+- ✗ Eles têm o menu na frente; volto quando parecerem prontos.
+- ✓ O menu é o ponto de partida; guio a mesa para ninguém se perder na fadiga de decisão.
+- ✗ Parece tudo bem; se precisarem, chamam.
+- ✓ Estou de olho nas minhas mesas. Se chamaram, eu perdi o sinal.
+
+**Varredura de antecipação — a cada volta na sala**
+- [ ] Copos abaixo de um terço identificados e proposta feita
+- [ ] Talheres e guardanapos conferidos nas mesas em curso
+- [ ] Mesas lidas: quem procura olhar, quem afastou o prato, quem espera
+- [ ] Uma proposta específica feita antes de qualquer pedido
+
+
+## 12 · Linguagem que descreve o prato
+
+Está muito bom, é o favorito dos clientes não vende nada e não ajuda ninguém. O que faz o cliente provar o especial, pedir outra entrada ou aceitar a sobremesa é a imagem que as palavras pintam.
+
+### O tripé da descrição
+
+1. Preparo e técnica: como é feito — cozinhado lentamente, selado, mantecado, gratinado.
+2. Textura e sensação: crocante, cremoso, aveludado, leve, suculento — o que a boca vai sentir.
+3. Sabor e caráter: herbáceo, defumado, cítrico, picante (e que tipo de picante: suave, vibrante, que aquece devagar).
+
+Treine ouvindo quem ama comida falar de comida: programas de culinária e competições são uma escola gratuita de vocabulário. Depois, pratique no briefing com os nossos pratos, até a linguagem virar reflexo.
+
+- ✗ O risotto é muito bom, todo mundo pede.
+- ✓ Risotto allo zafferano mantecado na hora: cremoso, com o perfume do açafrão e o ossobuco que desmancha.
+- ✗ A cotoletta é grande e gostosa.
+- ✓ Cotoletta alla milanese empanada e dourada na manteiga: crosta crocante, interior macio — o clássico de Milão.
+
+> **PALAVRAS QUE AFASTAM** — Alguns termos provocam rejeição imediata em muita gente (em inglês, moist é o exemplo clássico). Evite palavras que soam úmidas, pesadas ou técnicas demais sem imagem. Descreva para abrir o apetite, não para impressionar.
+
+> **TREINO DE BRIEFING** — Um prato por dia: cada pessoa descreve em 20 segundos usando o tripé. O responsável corrige e guarda as melhores frases para a equipe inteira usar.
+
+
+## 13 · Vender guiando
+
+Garçons são os vendedores da casa — só que quase ninguém os treina para vender. Sem treino, recomendação vira empurrão: apontar o item mais caro e torcer. Com treino, vira orientação: o cliente confia, escolhe bem e volta.
+
+### Qualificar antes de recomendar
+
+A primeira lição de vendas é fazer perguntas. Antes de recomendar, descubra:
+
+- Estão com vontade de algo mais leve ou mais encorpado hoje?
+- Preferem carne, peixe ou uma opção vegetariana?
+- O que estão desejando agora — algo clássico da casa ou uma surpresa?
+
+Quem recomenda sem perguntar está preenchendo quota. Quem pergunta, recomenda o que o cliente vai amar — e é isso que aumenta a conta sem custar a confiança.
+
+### Metas com treino, nunca sem
+
+Não há nada de errado em metas e incentivos — desde que a equipe saiba vender. Vendam mais sem treino vira vendam o mais caro, e o objetivo real se perde: a confiança do cliente, a refeição bem aproveitada e a vontade de voltar.
+
+| Fazer | Não fazer |
+|---|---|
+| Perguntar duas preferências antes de recomendar | Apontar direto o prato mais caro |
+| Recomendar uma opção certa + uma alternativa | Recitar o menu inteiro |
+| Nomear a proposta: trago a taça que acompanha o prato? | Posso trazer mais alguma coisa? (pergunta vazia) |
+
+
+## 14 · Autonomia para recuperar
+
+Erros acontecem; somos humanos. A diferença entre casas é a velocidade e a elegância da recuperação — e ela depende de a equipe ter autoridade para agir sem correr atrás do gerente a cada problema.
+
+### O método LAST
+
+1. Listen — ouvir: deixe o cliente contar o que aconteceu, sem interromper.
+2. Apologize — desculpar-se: reconheça e peça desculpa em nome da casa.
+3. Solve — resolver: corrija na hora, com ação concreta.
+4. Thank — agradecer: agradeça por terem avisado e pela paciência.
+
+É o mesmo espírito do nosso protocolo de reclamações. O que este capítulo acrescenta é a autonomia: quem atende resolve na mesa, dentro de limites claros.
+
+### Por que vou chamar o gerente custa caro
+
+- O cliente espera mais — e o erro parece maior do que era: por que precisa de um gerente para isto?
+- O responsável passa o turno apagando incêndios em vez de comandar a sala. É assim que nasce o esgotamento.
+- Detalhes se perdem entre a mesa e a gerência.
+
+Na maioria das vezes, a equipe chama o gerente porque ninguém definiu o que ela pode fazer sozinha. Defina: o que cada função resolve na hora (refazer prato, trocar bebida, cortesia dentro do limite), o que exige o responsável (alergia, álcool, conta, segurança) e onde fica a fronteira. Autoridade clara gera iniciativa; iniciativa gera cliente que lembra de como foi bem tratado.
+
+> **LIMITES — LER ANTES DE AGIR** — Autonomia não é carta branca: alergia, reação de saúde, cliente alterado, violência e emergências chamam o responsável imediatamente, como nos protocolos da casa. Dentro dos limites definidos, aja sem pedir licença.
+
+
+## 15 · Uma equipe só
+
+O cliente não enxerga seções. Não sabe quem é o garçom da mesa 14 e não se importa: para ele, qualquer pessoa de uniforme é a casa. Quando alguém de uniforme passa por ele no momento da necessidade, é a casa que passou.
+
+Não é minha mesa, não é minha seção, não é meu trabalho é a frase mais cara do salão. Copo vazio ignorado, guardanapo no chão, olhar que foge: cada falha pequena se soma, e o efeito espectador faz o resto — alguém vai cuidar disso, e ninguém cuida.
+
+### Propriedade coletiva
+
+- Seções e funções existem para organizar, não para criar fronteiras.
+- Minha seção está em ordem? Então ajudo o colega: reponho águas, limpo a mesa vizinha, atendo quem espera.
+- Ninguém é bom demais para apanhar um guardanapo ou ajudar outra mesa.
+- Ninguém conta favores: é assim que a sala funciona, e funciona melhor para todos — inclusive para quem ajuda.
+
+O cliente talvez não saiba explicar por que a noite foi melhor. Mas sente: a sala fica mais quente, tudo flui, todos olham por todas as mesas. Cultura assim não nasce de cartaz na parede; nasce do padrão que a liderança define e repete.
+
+- ✗ Isso não é minha seção, então não é meu trabalho.
+- ✓ Mesmo fora da minha seção, se um cliente precisa de algo, é minha responsabilidade como representante da casa.
+- ✗ Estamos lotados e sem padrão, então improviso até passar o pico.
+- ✓ Com sistemas claros e a gerência me apoiando, consigo priorizar o cliente mesmo no olho do furacão.
+
+
+## 16 · Padrões que ficam na sua folga
+
+Há uma segunda vida da sua influência: os padrões, hábitos e a cultura que você constrói presente continuam agindo quando você não está — no jeito como a equipe trata o cliente, apoia o colega e lidera depois. Se o padrão só se mantém porque você está fisicamente corrigindo, imagine o que acontece na sua folga.
+
+### Padrão escrito, padrão vivo
+
+Muita casa espera que a equipe saiba, por instinto, como fazer hospitalidade — sem nunca ter definido o padrão. Experiência anterior traz hábitos que podem não ser os nossos. Sem expectativa explícita, ninguém sabe exatamente o que se espera. As pessoas querem fazer bem o trabalho; mostre como fazemos aqui, com clareza, e o padrão se sustenta sem microgestão.
+
+### O caos é informação
+
+Períodos de pico — festas de fim de ano, eventos, temporada — expõem todas as falhas: onde o serviço quebra, onde a comunicação falha, como a equipe recupera (ou não). Não desperdice isso:
+
+1. Mantenha briefings e auditorias de turno mesmo no pico, nem que sejam curtos.
+2. Anote o que vê: cada falha vira item do plano de treino.
+3. Lembre quem está na sala: clientes novos (festas de empresa, visitas de fora) ligam restaurantes a memórias. Bem tratados hoje, voltam o ano inteiro.
+4. Na calmaria seguinte, transforme as anotações em padrões claros — para o próximo pico ser metade do caos.
+
+### Contratar mentalidade
+
+Experiência conta, mas mentalidade decide. Duas perguntas revelam mais que um currículo longo:
+
+1. Qual é o seu objetivo principal como garçom? Respostas só de giro e ticket médio mostram uma visão de caixa; quero que o cliente saia feliz mostra quem entende que venda é consequência de hospitalidade.
+2. Conte uma experiência difícil com um cliente. Procure responsabilidade: quem culpa a cozinha e o cliente joga os outros debaixo do ônibus; quem conta o próprio erro e como o virou, protege o padrão.
+
+Passos de serviço se treinam; mecânica se treina. Mentalidade certa torna o treino fácil — e é ela que mantém o padrão quando ninguém está olhando. E quando alguém for desligado, que nunca seja surpresa: se a pessoa não sabe por que saiu, a liderança falhou antes.
+
+**Auditoria de turno — anotar no caos**
+- [ ] Onde o serviço quebrou hoje? (passo, comunicação, recuperação)
+- [ ] Que padrão faltou ou ficou ambíguo?
+- [ ] Que cliente novo merece registro de preferência?
+- [ ] O que entra no plano de treino da calmaria?
+
+
+## Cenário · O prato mudou desde a última vez
+
+**Situação:** O cliente insiste que o prato está diferente da última vez que o comeu — e você tem quase certeza de que a receita não mudou.
+
+1. Não presuma: pode ter havido distração na cozinha, um ingrediente de fornecedor diferente, ou o paladar do cliente mudou. Você não sabe — e não precisa decidir quem está certo.
+2. Use o LAST: ouça até o fim, desculpe-se por não estar no padrão esperado, resolva, agradeça o aviso.
+3. Seja curioso e específico: o que exatamente está diferente? Sal, ponto, textura, temperatura?
+4. Refaça o prato ajustado ao gosto dele (menos sal, outro ponto) e acompanhe pessoalmente a entrega.
+5. Registre no debriefing: se houver padrão (mesmo prato, mesma queixa), leve à cozinha com fatos.
+
+**Erro a evitar:** Discutir a receita ou insinuar que o cliente está enganado. Ele pode não ter razão objetiva — mas tem razão sobre o próprio gosto: não gostou, e é isso que resolvemos.
+
+
+## Frases · Toques de mesa
+
+- PT: Por que escolheram a nossa casa hoje?
+  IT: Perché avete scelto noi oggi?
+  EN: What made you choose us tonight?
+  ES: ¿Por qué nos eligieron hoy?
+- PT: Vi que pediu esse prato, é um dos meus favoritos. Está no ponto que você gosta?
+  IT: Ho visto che ha ordinato questo piatto, è uno dei miei preferiti. È cotto come piace a lei?
+  EN: I see you ordered that dish — it's one of my favorites. Is it cooked to your liking?
+  ES: Veo que pidió este plato, es uno de mis favoritos. ¿Está en el punto que le gusta?
+- PT: O que poderia ter sido melhor? É para isso que estou aqui.
+  IT: Cosa avrebbe potuto essere migliore? Sono qui per questo.
+  EN: What could have been better? That's what I'm here for.
+  ES: ¿Qué podría haber sido mejor? Para eso estoy aquí.
+- PT: Estão com vontade de algo mais leve ou mais encorpado hoje?
+  IT: Avete voglia di qualcosa di più leggero o di più corposo oggi?
+  EN: Are you in the mood for something lighter or heartier tonight?
+  ES: ¿Les apetece algo más ligero o más contundente hoy?
+- PT: Para a mesa toda, sugiro um tinto leve que acompanha tanto a carne quanto o peixe.
+  IT: Per tutto il tavolo, suggerisco un rosso leggero che accompagna sia la carne sia il pesce.
+  EN: For the whole table, I'd suggest a lighter red that works with both the meat and the fish.
+  ES: Para toda la mesa, sugiero un tinto ligero que acompaña tanto la carne como el pescado.
+- PT: Lembrei da sua preferência da última visita. Posso trazer o mesmo?
+  IT: Mi sono ricordato della sua preferenza dell'ultima visita. Le porto lo stesso?
+  EN: I remembered your preference from your last visit. Shall I bring the same?
+  ES: Recordé su preferencia de la última visita. ¿Le traigo lo mismo?

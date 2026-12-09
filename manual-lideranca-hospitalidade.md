@@ -1327,3 +1327,9 @@ Passos de serviço se treinam; mecânica se treina. Mentalidade certa torna o tr
   IT: Mi sono ricordato della sua preferenza dell'ultima visita. Le porto lo stesso?
   EN: I remembered your preference from your last visit. Shall I bring the same?
   ES: Recordé su preferencia de la última visita. ¿Le traigo lo mismo?
+
+---
+
+# ATUALIZAÇÃO v5.0 — APP TRILÍNGUE (PT · IT · EN)
+
+O app La Bibbia passou a funcionar em português, italiano e inglês, com seletor de bandeiras no topo. Todo o conteúdo (categorias, capítulos, cenários, checklist do dia e interface) foi traduzido; as frases para clientes permanecem nos 4 idiomas (PT/IT/EN/ES) por desenho. Este manuscrito continua sendo a fonte em português; as traduções vivem nos dados do app (campos *_en/*_it em index.html).

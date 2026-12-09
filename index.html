@@ -451,6 +451,7 @@ const IDX=[];
 // capítulos
 CATEGORIE.forEach(cat=>{
   if(cat.tipo==="capitoli") cat.capitoli.forEach(cap=>{
+    IDX.push({tipo:"cap",href:"#cap/"+cap.id,rif:cat.nome+" · "+cap.t,s:cap.t+" — "+cat.nome});
     cap.b.forEach(b=>{const s=testoBloco(b);if(s)IDX.push({tipo:"cap",href:"#cap/"+cap.id,rif:cat.nome+" · "+cap.t,s});});
   });
 });
@@ -462,7 +463,7 @@ SCENARI.lista.forEach(s=>{
 });
 // frases (todos os idiomas juntos p/ busca multilíngue)
 FRASI.grupos.forEach(g=>g.f.forEach(l=>{
-  IDX.push({tipo:"frase",href:"#cat/frasi",rif:"Frase · "+g.t,s:l.join("  ·  ")});
+  IDX.push({tipo:"frase",href:"#cat/frasi",rif:"Frase · "+g.t,s:g.t+" · "+l.join("  ·  ")});
 }));
 // checklist
 OGGI.b.forEach(b=>{const s=testoBloco(b);if(s)IDX.push({tipo:"oggi",href:"#hoje",rif:"Checklist do dia",s});});

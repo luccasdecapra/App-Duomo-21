@@ -828,3 +828,271 @@ Vantagem real: você chega com legitimidade prévia. Risco: "ti prego, vieni" é
 ---
 
 *Documento de trabalho. Revisar a cada 6 meses, junto com a autoavaliação da equipe.*
+
+
+---
+
+# ATUALIZAÇÃO v4.1 — MODO LIDERANÇA (categoria 09 · Liderança & Presença)
+
+# 09 · Liderança & Presença
+### Comandar a sala, elevar as pessoas
+
+> Categoria nova para La Bibbia — Terrazza Duomo 21. Escrita na voz da casa, a partir de fontes de liderança e presença executiva (Melissa Marcus, MM Creative Media) e de serviço a clientes ultra-ricos (The Luxury Playbook, Olivia Ferney; literatura pública de hospitalidade UHNW), traduzidas para o nosso salão. Referências completas no fim.
+
+O cliente sente presença, clareza, ritmo e cuidado. Quem produz isso é um responsável presente. Esta categoria trata da pessoa que comanda a sala: como ela entra, como fala, como assume erros, como desenvolve a equipe e como atende quem pode ter tudo — sem perder a calma, a verdade ou a segurança.
+
+---
+
+## Artigo 1 · Presença que comanda a sala
+`#cap/presenca`
+
+Há responsáveis que entram na sala e a sala se ajeita. As conversas baixam, as costas endireitam, o olhar vai para a frente. Não levantaram a voz. Não pediram nada ainda. Apenas chegaram sabendo quem são e por que estão ali.
+
+Isto tem nome: presença. E presença não é dom de nascimento — é habilidade aprendível. Não é volume, não é intimidação, não é falar mais que os outros. É certeza comunicada em silêncio: postura, olhar, ritmo e a decisão deliberada de cada palavra.
+
+O contrário também existe: comandar pelo medo. Voz alta, ordens secas, ameaça velada. Funciona por uma noite e cobra por meses: a equipe esconde erros, o cliente percebe a tensão, e o padrão cai quando o responsável sai da sala.
+
+### Os três sinais da presença
+- **Corpo congruente.** As palavras dizem "está tudo sob controle"; o corpo precisa dizer o mesmo. Suspiro fundo antes de falar, cabeça balançando em "não" enquanto diz "sim", ombros encolhidos — tudo isso entrega insegurança que a boca nega. Quem comanda a sala alinha corpo e palavra.
+- **Economia de palavras.** Presença não enche o ar. Diz o necessário, com intenção, e deixa o silêncio trabalhar.
+- **Pertencimento.** Entrar como quem pertence àquele espaço: sem pedir licença para existir, sem ocupar o espaço dos outros. Nem encolhido, nem invasivo.
+
+### Faça / Não faça
+| Faça | Não faça |
+|---|---|
+| Entrar no turno com postura, olhar varrendo a sala | Entrar olhando o telefone ou o chão |
+| Falar baixo e claro; aproximar-se para ser ouvido | Levantar a voz por cima do barulho da sala |
+| Pausar antes de responder sob pressão | Responder no reflexo, com o corpo tenso |
+| Gravar-se falando e corrigir gestos que entregam nervosismo | Confiar só na intenção ("eu estava calmo por dentro") |
+
+**Treino:** grave um vídeo de 60 segundos apresentando o briefing do dia. Assista sem som: o corpo transmite certeza? Depois ouça sem imagem: a voz transmite? Ajuste um gesto por semana.
+
+---
+
+## Artigo 2 · O superpoder do responsável
+`#cap/superpoder`
+
+Pergunte a dez profissionais no que são melhores e nove vão hesitar. No entanto, toda casa quer saber onde cada pessoa rende mais — para usá-la ali e para saber que lacuna ela preenche na equipe.
+
+Chame de superpoder: aquilo que você faz melhor que a média, de forma consistente, e que os outros reconhecem em você. Calma sob pressão. Memória de preferências. Leitura de mesa. Ritmo de serviço. Recuperação de cliente difícil. Formação de novatos.
+
+### Como descobrir o seu
+1. Escolha três pessoas que já trabalharam com você (um par, alguém da cozinha, um gerente).
+2. Pergunte: "Quando você pensa em mim trabalhando, quais dois ou três adjetivos vêm à mente?"
+3. O adjetivo que se repetir — e que ressoar em você — é o seu superpoder.
+
+### Como usar
+- **Posicione-se onde ele rende.** Se o seu superpoder é leitura de mesa, seja você a receber os clientes difíceis e as mesas de ocasião. Se é ritmo, comande o passe e o giro.
+- **Diga-o com naturalidade.** Em avaliações e conversas de crescimento, saiba nomear: "O meu forte é recuperar mesas em risco; é onde eu gero mais valor para a casa."
+- **Cubra a lacuna sem fingir.** Superpoder não é desculpa para o resto: é a sua ponta de lança, não o seu esconderijo.
+
+**Exercício desta semana:** faça as três perguntas, anote os adjetivos e escreva uma frase: "O meu superpoder é ___; esta semana vou usá-lo em ___." Marque no checklist do líder.
+
+---
+
+## Artigo 3 · Falar para agregar valor
+`#cap/falar-valor`
+
+Antes de abrir a boca — no briefing, no passe, numa reunião, à mesa — passe pelo teste: *o que vou dizer agrega valor a esta conversa, ou estou falando por falar?*
+
+Se agrega: fale. Seja breve, deixe pousar, pare.
+Se não agrega: silêncio. Quem fala por falar se desvaloriza na sala; quem fala com intenção é ouvido quando importa.
+
+### Os 60 segundos
+Atenção é curta, inclusive a de gerentes e clientes. Atualizações e respostas fortes cabem em 60 segundos:
+1. **Gancho** (5 segundos): por que vale ouvir — "Temos um risco e uma solução."
+2. **Situação** (15 segundos): o fato, sem novela.
+3. **Ação** (20 segundos): o que você fez ou propõe.
+4. **Resultado** (20 segundos): o efeito, com número quando houver.
+
+É o formato SAR: Situação, Ação, Resultado. Serve para relatar um incidente à gerência, propor uma mudança no giro, explicar um atraso à mesa e responder em avaliações. Histórias longas escondem o ponto; 60 segundos bem feitos seguram a sala.
+
+### Limpe a fala
+Muletas — "é...", "tipo", "né", "um" — nascem da pressa e do nervosismo. Quando se repetem, viram a única coisa que o ouvinte escuta. Antídoto: desacelerar e pausar entre frases. A pausa não é fraqueza; é autoridade.
+
+| Faça | Não faça |
+|---|---|
+| Começar pelo ponto: "Precisamos de mais um no terraço às 21h" | Começar por três minutos de contexto |
+| Uma ideia por intervenção | Empilhar cinco assuntos de uma vez |
+| Terminar e olhar; deixar a frase pousar | Preencher o silêncio com mais palavras |
+| Pausar em vez de "é..." | Acelerar quando está nervoso |
+
+---
+
+## Artigo 4 · Assumir o erro, corrigir a rota
+`#cap/assumir-erro`
+
+Quatro palavras que líderes fortes usam mais: **"Eu errei nisto."**
+
+Sem cinco minutos de contexto. Sem desculpas em excesso. A equipe já sabe quando algo deu errado — e sabe de quem foi a decisão. O que ela observa é como você se apresenta depois: "Decidi com a informação que tinha naquele momento. Não foi a decisão certa. Aqui está a correção."
+
+Quem assume assim ganha mais respeito, não menos. Quem se esconde atrás de justificativas ensina a equipe a esconder também — e erro escondido em sala vira cliente prejudicado.
+
+### A fórmula da casa
+1. **Nomear** o erro em uma frase.
+2. **Assumir** sem culpar cozinha, equipe ou sistema diante de quem quer que seja.
+3. **Corrigir** com ação concreta e prazo.
+4. **Registrar** para não repetir (o que muda no processo?).
+
+O mesmo vale para o cliente: é o espírito do nosso protocolo de reclamações — ouvir, reconhecer, agir, acompanhar. Desculpa sincera e curta; correção rápida e visível.
+
+### Quando o erro é seu e a promoção não vem
+Ser preterido dói. O que fazer: pedir feedback específico — "O que me tornaria a melhor escolha? Quais são os meus pontos cegos?" — e digerir sem amargura. Mesmo que você discorde, alguém na casa enxerga assim; decida o que mudar. Amargura visível confirma a decisão de quem não promoveu. Postura construtiva constrói a próxima oportunidade.
+
+---
+
+## Artigo 5 · Como é ser liderado por você
+`#cap/liderado-por-voce`
+
+A pergunta certa não é "como estou indo?". É: **"Como é ser liderado por mim?"**
+
+Se perguntássemos a cinco pessoas da sua equipe, as respostas surpreenderiam você? Esta é a sua reputação de liderança — a sua marca dentro da casa. E marca pessoal também é isto: o que dizem de você quando você não está na sala.
+
+### As quatro perguntas do 1:1
+Faça-as a cada pessoa, uma vez por mês, e ouça sem se defender:
+1. Você consegue me trazer más notícias sem medo da minha reação?
+2. As minhas direções são claras, ou você gasta tempo adivinhando o que eu quis dizer?
+3. Você está se desenvolvendo aqui, ou sente que vai estagnar?
+4. Você sabe exatamente onde está comigo — o que está bom e o que precisa melhorar?
+
+### Descubra a sua marca
+- Pergunte a um par: "O que você acha que dizem de mim quando não estou na sala? Não vai me magoar; preciso da verdade."
+- Pergunte ao gerente: "Quando falam de mim para cima, o que dizem? Quero construir a reputação certa."
+- Regra de ouro: **não se defenda**. Agradeça, anote, pense depois. Quem se defende fecha a torneira da verdade.
+
+Elogio não é avanço. Ser "ótimo" no feedback e ver a oportunidade ir para outro acontece com quem executa bem mas não é visto por quem decide. Visibilidade honesta — mostrar resultados, comunicar impacto, estar presente nas conversas certas — faz parte do trabalho de liderar. Não é falsidade: é deixar o seu trabalho ser conhecido por quem precisa conhecê-lo.
+
+---
+
+## Artigo 6 · Clientes que podem ter tudo
+`#cap/clientes-uhnw`
+
+Há clientes para quem "não" quase não existe: assistentes, motoristas e concierges passam o dia transformando pedidos em certezas. Eles não pagam por ostentação. Pagam por **certeza, tempo e privacidade** — zero erro, zero fricção, zero exposição.
+
+Atender esse cliente na nossa casa não exige orçamento infinito. Exige quatro disciplinas:
+
+### 1. Certeza, nunca "talvez"
+"Talvez libere uma mesa" soa gentil e é desrespeito: transfere a incerteza para quem paga para não tê-la. Verifique de imediato e responda claro. Se não há, diga não com a melhor alternativa pronta:
+> "Neste momento o terraço está completo até às 22h. Posso oferecer já a mesa interna com vista para o Duomo, ou reservar o terraço para amanhã no horário que preferir. Qual prefere?"
+
+### 2. Curar, não listar
+Esse cliente sofre de fadiga de decisão. Dez opções é falha; **uma opção perfeita + uma reserva** é padrão. Um vinho certo para o prato e a ocasião, com uma alternativa — não a carta inteira recitada.
+
+### 3. Modo privado
+Discrição não é só não vazar dados: é não vazar atenção. Reconheça quando o cliente está em modo privado (conversa baixa, olhar fechado, acompanhantes de trabalho) e ajuste proximidade, volume e frequência de abordagens. Proteja-o de fotos e de olhares, como já fazemos com quem pede a vista.
+
+### 4. Plano B invisível
+Pedidos extravagantes fazem parte: a mesa impossível, o clima perfeito, o item fora do menu. O trabalho é mover montanhas dentro da segurança e da lei — com o plano B pronto em silêncio antes do pedido: sombra e aquecedores verificados, mudança para dentro ensaiada, alternativa de prato conversada com a cozinha. Quando o pedido vem, a resposta já existe.
+
+Trabalhe também com quem trabalha para eles: assistentes e chefes de gabinete reservam eventos e mesas especiais. Trate-os como parceiros: resposta rápida, certeza por escrito, nenhum "talvez".
+
+Todo cliente tem orçamento, mesmo quem diz que não tem. Preço transparente, dito com elegância, continua sendo respeito.
+
+**Limite inegociável:** segurança, lei e dignidade da equipe vêm antes de qualquer pedido. Certeza é clareza + alternativa — nunca promessa falsa.
+
+---
+
+## Artigo 7 · Visibilidade com resultado
+`#cap/visibilidade`
+
+Você pode ser o melhor executor da casa e ainda assim ver a promoção ir para outro. Acontece em todo lugar: quem avança não é sempre quem mais trabalha, e sim quem combina execução com presença — quem sabe falar do impacto do próprio trabalho diante de quem decide.
+
+Isto não é injustiça para lamentar; é o jogo para aprender a jogar sem perder a essência.
+
+### Falar de si sem arrogância
+Arrogância é tom: tudo gira em torno de mim. Confiança é fato: "nesta semana recuperamos 6 mesas em risco e fechamos o giro 20 minutos mais cedo sem reclamações". Conte resultados com histórias curtas: tempo, dinheiro ou recursos economizados; direção mudada; cliente que voltou. A pergunta-guia: **o que mudou porque eu trabalhei aqui?**
+
+### Segurar a posição sob pressão
+Você será desafiado: pelo gerente, pelo chef, por um cliente VIP, numa avaliação. Desabar — recuar, tropeçar nas palavras, ceder por reflexo — custa caro. Segurar a posição não é teimosia: é responder com firmeza e reflexão, sustentar o que é verdade e ceder no que é negociável. Treina-se: prepare os seus pontos, respire, responda ao argumento, não ao tom.
+
+### Rede além do círculo
+Ninguém cresce sozinho. Cultive a camada além dos íntimos: responsáveis de outras casas, concierges, fornecedores, pares de Milão. Um café de 20 minutos por mês troca soluções que nenhum manual tem — é o espírito Les Clefs d'Or aplicado à nossa função.
+
+### Diálogo interno de líder
+Turnos duros virão. Troque o "nunca vai dar certo" por duas práticas: a **lista de vitórias da semana** (o que correu bem, por menor que seja) e um **aquecimento** antes dos momentos grandes (música, respiração, a frase que você dirá primeiro). Quem treina a própria cabeça para o fracasso acaba acreditando nele.
+
+---
+
+## Cenário · O gerente desafia a sua decisão diante da equipe
+`#sce/desafio-gerente`
+
+**A SITUAÇÃO** — No meio do serviço, o gerente questiona em voz alta, diante de dois garçons, a sua decisão de segurar uma mesa do terraço para uma reserva VIP atrasada.
+
+**O caminho**
+1. Não desabe nem devolva no mesmo tom. Respire; a equipe está aprendendo com a sua reação.
+2. Responda ao fato em 20 segundos: "A reserva é das 20h30, ligaram confirmando 10 minutos de atraso; seguro até às 20h45 e libero em seguida."
+3. Se houver divergência de critério, proponha: "Decidimos agora e alinhamos o critério no fim do serviço?"
+4. Depois, a sós: peça feedback específico e combine como divergências serão tratadas durante o serviço (curtas e factuais; conversa completa depois).
+
+**O que dizer**
+- PO: "Entendido. A reserva confirmou dez minutos de atraso; seguro até às 20h45 e libero. Alinhamos o critério no fim do serviço?"
+- IT: "Capito. La prenotazione ha confermato dieci minuti di ritardo; tengo il tavolo fino alle 20:45 e poi lo libero. Allineiamo il criterio a fine servizio?"
+- EN: "Understood. The reservation confirmed a ten-minute delay; I'll hold until 8:45 and release after that. Shall we align the criteria after service?"
+- ES: "Entendido. La reserva confirmó diez minutos de retraso; mantengo la mesa hasta las 20:45 y luego la libero. ¿Alineamos el criterio al final del servicio?"
+
+**O ERRO A EVITAR** — Justificar-se por cinco minutos diante da equipe, ou ceder em silêncio e guardar ressentimento. Firmeza breve agora; conversa completa depois.
+
+---
+
+## Cenário · O cliente pede o impossível
+`#sce/pedido-impossivel`
+
+**A SITUAÇÃO** — Um cliente VIP pede, sem reserva, a melhor mesa do terraço "agora", com o terraço completo e vento aumentando. Ele está acostumado a ouvir sim.
+
+**O caminho**
+1. Certeza imediata, sem "talvez": verifique em segundos o estado real das mesas e do clima.
+2. Ative o plano B invisível: mesa interna com vista pronta, aquecedores/sombra verificados, alternativa de horário real.
+3. Ofereça uma opção perfeita + uma reserva, com transparência de tempo: "O terraço está completo até às 22h e o vento está subindo. Tenho agora a mesa interna com vista direta para o Duomo; ou reservo o terraço amanhã às 19h, no pôr do sol."
+4. Se ele insistir no impossível ou no inseguro (terraço com vento forte), mantenha o limite com elegância: segurança não se negocia; a alternativa continua de pé.
+5. Registre a preferência: da próxima vez, a mesa dele estará prevista antes de ele pedir.
+
+**O que dizer**
+- PO: "Verifiquei agora: o terraço está completo até às 22h. Tenho a mesa interna com vista direta para o Duomo, pronta neste momento — ou reservo o terraço amanhã às 19h. Qual prefere?"
+- IT: "Ho verificato ora: la terrazza è completa fino alle 22:00. Ho il tavolo interno con vista diretta sul Duomo, pronto in questo momento — oppure le prenoto la terrazza domani alle 19:00. Quale preferisce?"
+- EN: "I've just checked: the terrace is fully booked until 10 p.m. I have the indoor table with a direct Duomo view ready right now — or I can reserve the terrace for tomorrow at 7 p.m. Which do you prefer?"
+- ES: "Acabo de verificar: la terraza está completa hasta las 22:00. Tengo la mesa interior con vista directa al Duomo, lista en este momento — o le reservo la terraza mañana a las 19:00. ¿Cuál prefiere?"
+
+**O ERRO A EVITAR** — Prometer "vou ver o que consigo" e sumir por dez minutos. Para este cliente, espera sem certeza é a maior falta de respeito.
+
+---
+
+## Frases novas · Certeza e alternativas (grupo para Frases para Clientes)
+
+1. **Verifico já e volto com a resposta certa.**
+   IT: Verifico subito e torno con la risposta certa. · EN: I'll check right away and come back with a definite answer. · ES: Lo verifico enseguida y vuelvo con la respuesta segura.
+2. **Neste momento está completo até às 22h. Tenho duas opções reais para si.**
+   IT: Al momento è completo fino alle 22:00. Ho due opzioni reali per lei. · EN: We're fully booked until 10 p.m. I have two real options for you. · ES: En este momento está completo hasta las 22:00. Tengo dos opciones reales para usted.
+3. **A minha recomendação é esta; como alternativa, esta outra.**
+   IT: La mia raccomandazione è questa; in alternativa, quest'altra. · EN: My recommendation is this one; as an alternative, this other one. · ES: Mi recomendación es esta; como alternativa, esta otra.
+4. **Está tudo tratado. Não precisa se preocupar com nada.**
+   IT: È tutto organizzato. Non deve preoccuparsi di nulla. · EN: Everything is taken care of. You don't need to worry about a thing. · ES: Está todo organizado. No tiene que preocuparse por nada.
+5. **Prefere que tratemos tudo com o seu assistente?**
+   IT: Preferisce che gestiamo tutto con il suo assistente? · EN: Would you prefer we arrange everything through your assistant? · ES: ¿Prefiere que gestionemos todo con su asistente?
+6. **Lamento: isto não posso fazer com segurança. O que posso fazer é isto.**
+   IT: Mi dispiace: questo non posso farlo in sicurezza. Ciò che posso fare è questo. · EN: I'm sorry: I can't do that safely. What I can do is this. · ES: Lo siento: esto no puedo hacerlo con seguridad. Lo que sí puedo hacer es esto.
+
+---
+
+## Checklist do líder (semanal)
+
+- [ ] Fiz as três perguntas do superpoder e escrevi a minha frase
+- [ ] Gravei um vídeo de 60 segundos e corrigi um gesto ou muleta
+- [ ] Fiz pelo menos dois 1:1 com as quatro perguntas "como é ser liderado por mim"
+- [ ] Perguntei a um par ou ao gerente o que dizem de mim — sem me defender
+- [ ] Relatei um resultado da semana em formato SAR, com número
+- [ ] Assumi um erro em voz alta e mostrei a correção
+- [ ] Escrevi a lista de vitórias da semana
+- [ ] Falei com um par de fora da casa (rede além do círculo)
+- [ ] Verifiquei o plano B do terraço (clima, aquecedores, mudança para dentro)
+- [ ] Atualizei preferências de clientes VIP para antecipar o próximo pedido
+
+---
+
+## Referências desta categoria
+- Melissa Marcus — MM Creative Media (liderança e presença executiva): https://mmcreativemedia.com/
+- Olivia Ferney — The Luxury Playbook / Top Tier Travel (clientes UHNW): https://luxuryplaybook.co/
+- The Manual — How the wealthy travel (certeza, privacidade, acesso): https://www.themanual.com/travel/booking-luxury-travel/
+- Travel Weekly — Creating lasting bonds with UHNW clients (consistência, antecipação, discrição): https://www.TravelWeekly.com/World-of-Luxury/Creating-Lasting-Bonds-with-Ultra-High-Net-Worth-Clients
+- Comunicação ultra-luxo e o custo do "talvez": https://godknowsiwanttobreakfree.com/2025/10/01/the-218-billion-communication-secret-that-separates-five-star-from-ultra-luxury/
+- Padrões de treinamento luxury (curadoria e discrição): https://savoy-hotel-dusseldorf.com/how-to-train-your-team-on-luxury12-service-standards-effectively/
+- Pedidos extravagantes de clientes ultra-ricos (relatos públicos): https://davidsguide.com/9-insane-requests-billionaires-make-of-their-luxury-travel-agent

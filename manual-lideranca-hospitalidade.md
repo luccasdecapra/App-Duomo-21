@@ -1333,3 +1333,9 @@ Passos de serviço se treinam; mecânica se treina. Mentalidade certa torna o tr
 # ATUALIZAÇÃO v5.0 — APP TRILÍNGUE (PT · IT · EN)
 
 O app La Bibbia passou a funcionar em português, italiano e inglês, com seletor de bandeiras no topo. Todo o conteúdo (categorias, capítulos, cenários, checklist do dia e interface) foi traduzido; as frases para clientes permanecem nos 4 idiomas (PT/IT/EN/ES) por desenho. Este manuscrito continua sendo a fonte em português; as traduções vivem nos dados do app (campos *_en/*_it em index.html).
+
+---
+
+## v6.0 — Técnica de Sala & Luxo + Liderança restaurada, trilíngue (2026-12-11)
+
+Base nova do Lucas (categoria Técnica de Sala & Luxo, 13 capítulos, figuras SVG, manifest) com a Liderança & Presença restaurada (16 capítulos, 3 cenários, 2 grupos de frases): 10 categorias, 54 capítulos, 11 cenários, 48 frases. Tradução PT/IT/EN refeita com terminologia de luxo de hotelaria e F&B (ospite/guest, maître d hôtel, brigade, covers, service recovery, guest journey); bandeiras no topo trocam tudo, incluindo textos dos diagramas e busca no idioma ativo. Publicada via Muse.

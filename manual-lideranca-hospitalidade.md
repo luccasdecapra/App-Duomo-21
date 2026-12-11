@@ -1339,3 +1339,7 @@ O app La Bibbia passou a funcionar em português, italiano e inglês, com seleto
 ## v6.0 — Técnica de Sala & Luxo + Liderança restaurada, trilíngue (2026-12-11)
 
 Base nova do Lucas (categoria Técnica de Sala & Luxo, 13 capítulos, figuras SVG, manifest) com a Liderança & Presença restaurada (16 capítulos, 3 cenários, 2 grupos de frases): 10 categorias, 54 capítulos, 11 cenários, 48 frases. Tradução PT/IT/EN refeita com terminologia de luxo de hotelaria e F&B (ospite/guest, maître d hôtel, brigade, covers, service recovery, guest journey); bandeiras no topo trocam tudo, incluindo textos dos diagramas e busca no idioma ativo. Publicada via Muse.
+
+## v6.1 — Acesso por código, registro do telefone e estudo em 15 minutos (2026-12-11)
+
+Porta de acesso com código da casa: na primeira abertura o telefone se registra (código + nome) e nunca mais pede; novo capítulo "Estudo em 15 minutos" na Técnica (13 dias, um capítulo por dia: 5 min de leitura, 3 focos, drill, frase do dia IT/EN, 2 min de revisão) com progresso salvo por telefone e barra X/13. Trilíngue PT/IT/EN. Publicada via Muse.
